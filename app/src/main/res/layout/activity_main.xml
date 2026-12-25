@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_light_grey"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="My Bookings"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_navy"
+        android:layout_marginBottom="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/card_white"
+        android:padding="16dp"
+        android:elevation="4dp">
+
+        <TextView
+            android:id="@+id/tvWorkshopName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Apex Auto Workshop"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"/>
+
+        <TextView
+            android:id="@+id/tvServiceType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Service: Engine Oil &amp; Brake Check"
+            android:textSize="14sp"
+            android:textColor="@color/text_muted"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/tvBookingStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Status: Pending"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/status_pending"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnScanQr"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Scan QR to Check-In"
+            android:backgroundTint="@color/accent_orange"
+            android:textColor="@color/card_white"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnOpenAdmin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Switch to Admin Dashboard (Demo)"
+        android:backgroundTint="@color/primary_navy"
+        android:textColor="@color/card_white"
+        android:layout_marginTop="24dp"/>
+
+</LinearLayout>

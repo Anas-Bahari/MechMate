@@ -1,0 +1,48 @@
+<resources>
+    <!-- Styles for the map and workshop details screens only. -->
+    <color name="maps_line">#E2E8F0</color>
+    <color name="maps_orange_soft">#FFEDD5</color>
+    <color name="maps_text_quiet">#475569</color>
+
+    <style name="Theme.MechMate.Maps" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/accent_orange</item>
+        <!-- Navy on orange: white text on this orange is hard to read. -->
+        <item name="colorOnPrimary">@color/primary_navy</item>
+        <item name="colorSecondaryContainer">@color/maps_orange_soft</item>
+        <item name="colorOnSecondaryContainer">@color/primary_navy</item>
+        <item name="colorSurface">@color/card_white</item>
+        <item name="colorOnSurface">@color/primary_navy</item>
+        <item name="colorOnSurfaceVariant">@color/maps_text_quiet</item>
+        <item name="colorOutline">@color/maps_text_quiet</item>
+        <item name="android:colorBackground">@color/bg_light_grey</item>
+        <item name="android:windowBackground">@color/bg_light_grey</item>
+        <item name="android:statusBarColor">@color/primary_navy</item>
+        <item name="android:navigationBarColor">@color/primary_navy</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Maps.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/primary_navy</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Maps.Heading" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/primary_navy</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Maps.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/primary_navy</item>
+    </style>
+    <style name="Maps.Quiet" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/maps_text_quiet</item>
+    </style>
+
+    <style name="Maps.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/primary_navy</item>
+        <item name="titleTextColor">@color/card_white</item>
+        <item name="navigationIconTint">@color/card_white</item>
+    </style>
+    <style name="Maps.OutlinedButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/primary_navy</item>
+        <item name="iconTint">@color/primary_navy</item>
+    </style>
+</resources>
